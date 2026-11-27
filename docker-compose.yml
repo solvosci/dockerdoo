@@ -1,6 +1,6 @@
 services:
   odoo:
-    # image: iterativodo/dockerdoo:${ODOO_VERSION}
+    image: iterativodo/dockerdoo:${ODOO_VERSION}
     build:
       context: .
       dockerfile: Dockerfile
@@ -14,8 +14,8 @@ services:
     restart: unless-stopped
 
     ports:
-      - 8669:8069
-      - 8672:8072
+      - 8069:8069
+      - 8072:8072
 
     volumes:
       # Host paths (.ssh configuration)
